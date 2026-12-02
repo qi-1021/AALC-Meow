@@ -7,8 +7,8 @@
       "name": "AALC (AhabAssistantLimbusCompany)",
       "repository": "https://github.com/KIYI671/AhabAssistantLimbusCompany",
       "path": "upstream/aalc",
-      "pinned_commit": "ad2700b3db1dc1ca401775781a69dbfcc0f39e42",
-      "pinned_tag": "V1.6.3-beta.7",
+      "pinned_commit": "70f432b1a7b339359fea62fdf64d31c6f2307965",
+      "pinned_tag": "V1.6.3-beta.9",
       "description": "上游业务资源仓库，提供 interface.json、tasks、resource、teams/mirror/event 等全量识别模板与流程逻辑（唯一权威参考）"
     },
     "maa_framework": {
